@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Shaunka Pandya
 
-I'm a passionate **Computer Engineering 7th Semester** student with a strong interest in **Data Science, Artificial Intelligence, and Machine Learning**.  
+I'm a passionate **Computer Engineer** with a strong interest in **Data Science, Artificial Intelligence, and Machine Learning**.  
 Currently, I’m diving deep into AI/ML algorithms, exploring **OpenCV** for computer vision projects, and enhancing my practical skills through real-world applications.
 
 ---
