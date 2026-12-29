@@ -6,7 +6,7 @@ Currently, I’m diving deep into AI/ML algorithms, exploring **OpenCV** for com
 ---
 
 ## 🔭 What I’m Working On
-- **Data Science & Machine Learning**: Building predictive models, data analysis, and visualizations.  
+- **Data Science & Machine Learning**: Building predictive models, data analysis, and visualizations. 
 - **OpenCV Projects**: Developing computer vision solutions for image and video processing.  
 - **Computer Engineering Ventures**: Combining academic learning with hands-on projects to strengthen technical expertise.  
 
